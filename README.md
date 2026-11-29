@@ -12,6 +12,7 @@ Each lab includes its objective, implementation workflow, screenshots, validatio
 | 02 | [AWS IAM Users, Groups, and Access Control](Lab-02-AWS-IAM/README.md) | IAM groups, least privilege, EC2 access testing, SCP troubleshooting |
 | 03 | [Build a VPC and Launch a Web Server](Lab-03-VPC-Web-Server/README.md) | VPC, public and private subnets, route tables, security groups, EC2 |
 | 04 | [Introduction to Amazon EC2](Lab-04-Introduction-to-EC2/README.md) | EC2, Apache, security groups, instance monitoring, resizing, stop protection |
+| 05 | [Working with Amazon EBS](Lab-05-Amazon-EBS/README.md) | EBS volumes, EC2, snapshots, data recovery |
 | 06 | [Elastic Load Balancing and EC2 Auto Scaling](Lab-06-Elastic-Load-Balancing-and-Auto-Scaling/README.md) | AMIs, Application Load Balancer, target health, launch templates, Auto Scaling, CloudWatch |
 | 07 | [AWS Lambda Scheduled EC2 Stop](Lab-07-AWS-Lambda-EC2-Stop-Automation/README.md) | Lambda, Python, EventBridge, boto3, EC2, CloudWatch |
 | 08 | [Amazon RDS Multi-AZ MySQL](Lab-08-Amazon-RDS-Multi-AZ-MySQL/README.md) | RDS for MySQL, Multi-AZ deployment, DB subnet groups, security groups, web application testing |
